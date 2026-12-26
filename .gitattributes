@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+Content/Mediterranean_Coast/** filter=lfs diff=lfs merge=lfs -text
+
+Content/MS_ForestTut/** filter=lfs diff=lfs merge=lfs -text
